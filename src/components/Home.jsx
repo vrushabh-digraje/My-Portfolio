@@ -11,7 +11,7 @@ function Home() {
 
     const words = [
       "Full Stack Developer",
-      "Java Developer",
+      "Python Developer",
       "MERN Stack Developer",
       "React Developer"
     ];
